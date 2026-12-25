@@ -2,7 +2,7 @@
 
 **Price analysis and fair-price prediction for 10,000+ Bangalore property listings.** It explores what drives prices, estimates a fair price for any home, and flags under- and over-priced listings.
 
-🔗 **Live app:** `<add your Streamlit link>`
+🔗 **Live app:** https://blr-realestatee.streamlit.app/
 
 ![app](docs/app.png)
 
